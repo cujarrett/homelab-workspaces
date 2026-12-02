@@ -1,0 +1,17 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: Api
+metadata:
+  name: aws-cost-exporter
+  namespace: aws-cost-exporter
+spec:
+  parameters:
+    image: ghcr.io/cujarrett/aws-cost-exporter:sha-a946bd85d1f6832edcf7ce9c9eb2dc842e9981a5
+    repo: https://github.com/cujarrett/aws-cost-exporter
+    port: 8080
+    # Serves metrics on the traffic port, so the default 9090 would scrape nothing.
+    metricsPort: 8080
+    # CloudWatch in us-east-1 is the only call it makes.
+    consumes:
+      - { host: monitoring.us-east-1.amazonaws.com }
+    managedSecretRefs:
+      - name: aws-cost-exporter-credentials
