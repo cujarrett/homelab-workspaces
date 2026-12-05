@@ -1,2 +1,4 @@
 createdAt: "2026-12-05T00:24:42Z"
-slot: "demo2"
+slot: demo2
+phaseTimes:
+    "1": "2026-12-05T00:24:50Z"
