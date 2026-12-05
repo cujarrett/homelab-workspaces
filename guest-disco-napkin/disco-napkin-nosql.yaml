@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "disco-napkin-nosql"
+  namespace: "guest-disco-napkin"
+spec:
+  parameters:
+    dataRetention: "delete"
