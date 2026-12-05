@@ -11,6 +11,8 @@ spec:
     metricsPort: 8080
     consumes:
       - { host: api.github.com }
+      # Reads base image digests for the drift gauge.
+      - { host: ghcr.io }
     configFrom:
       - github-exporter-config
     managedSecretRefs:
