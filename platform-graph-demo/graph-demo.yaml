@@ -5,7 +5,7 @@ metadata:
   namespace: platform-graph-demo
 spec:
   parameters:
-    image: ghcr.io/cujarrett/platform-graph-demo-spa:sha-ad8d9b05246e1c0e8e5b7e1e6a1f120c801ec5c5
+    image: ghcr.io/cujarrett/platform-graph-demo-spa:sha-01fe8955de1374f6b4efe8b286a040428b605dc5
     repo: https://github.com/cujarrett/platform-graph-demo
     host: graph.mattjarrett.dev
     replicas: 1
