@@ -5,7 +5,7 @@ metadata:
   namespace: platform-graph-demo
 spec:
   parameters:
-    image: ghcr.io/cujarrett/platform-graph-demo-backend:sha-7cb7977ca88b92b27d1249789941a52ceb87b483
+    image: ghcr.io/cujarrett/platform-graph-demo-backend:sha-1aa9ad83c6771453fb49e84e68c1912af611e998
     repo: https://github.com/cujarrett/platform-graph-demo
     port: 8080
     replicas: 1
