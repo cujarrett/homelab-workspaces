@@ -5,7 +5,7 @@ metadata:
   namespace: weather-exporter
 spec:
   parameters:
-    image: ghcr.io/cujarrett/weather-exporter:sha-11ffcca1e712cf7f6f6f74c8d78616f8914d1392
+    image: ghcr.io/cujarrett/weather-exporter:sha-87b2bbcf691a5d77f625e63415c2a02a98a3becd
     repo: https://github.com/cujarrett/weather-exporter
     port: 8080
     metricsPort: 8080
