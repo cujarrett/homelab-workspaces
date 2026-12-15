@@ -5,7 +5,7 @@ metadata:
   namespace: my-vinyl
 spec:
   parameters:
-    image: ghcr.io/cujarrett/my-vinyl-api:sha-538089e8970c1a3be0b21443fe47757337a4c0c2
+    image: ghcr.io/cujarrett/my-vinyl-api:sha-cbccdd99f9631cc91af6dd5a5428251dd162014d
     repo: https://github.com/cujarrett/my-vinyl-api
     port: 8080
     replicas: 1
