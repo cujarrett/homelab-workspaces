@@ -5,7 +5,7 @@ metadata:
   namespace: github-exporter
 spec:
   parameters:
-    image: ghcr.io/cujarrett/github-exporter:sha-dcfab06e4be42759104024498cd029e2880a41b1
+    image: ghcr.io/cujarrett/github-exporter:sha-057d40adc2e8197d09eb68c8c63c08f97b261902
     port: 8080
     # Serves metrics on the traffic port, so the default 9090 would scrape nothing.
     metricsPort: 8080
