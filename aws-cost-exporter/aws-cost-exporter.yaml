@@ -5,7 +5,7 @@ metadata:
   namespace: aws-cost-exporter
 spec:
   parameters:
-    image: ghcr.io/cujarrett/aws-cost-exporter:sha-e7982159444b72e8eda898a54b878c3284f7a8a4
+    image: ghcr.io/cujarrett/aws-cost-exporter:sha-8b82412b64452baa81d5e050358da0d30fd3c6d4
     repo: https://github.com/cujarrett/aws-cost-exporter
     port: 8080
     # Serves metrics on the traffic port, so the default 9090 would scrape nothing.
