@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "chrome-penguin-store"
-  namespace: "guest-chrome-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
