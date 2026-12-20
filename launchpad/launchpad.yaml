@@ -7,7 +7,7 @@ metadata:
   namespace: launchpad
 spec:
   parameters:
-    image: ghcr.io/cujarrett/launchpad:sha-21e7357d3b9ccb946d09c58602abe9aa7fb67b3a
+    image: ghcr.io/cujarrett/launchpad:sha-a85e60b6a079c18acb3c02a935b50ffbcc3bed08
     repo: https://github.com/cujarrett/launchpad
     host: launchpad.mattjarrett.dev
     size: sm
