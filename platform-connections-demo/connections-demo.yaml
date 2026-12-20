@@ -5,7 +5,7 @@ metadata:
   namespace: platform-connections-demo
 spec:
   parameters:
-    image: ghcr.io/cujarrett/platform-connections-demo-spa:sha-781c1e8a431e05d52d55cdc1a63b6214d1c92ec0
+    image: ghcr.io/cujarrett/platform-connections-demo-spa:sha-bb8778a62bb4815d0167b06c76127419f8870d95
     repo: https://github.com/cujarrett/platform-connections-demo
     host: connections.mattjarrett.dev
     replicas: 1
