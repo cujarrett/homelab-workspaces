@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "velvet-rocket-store"
+  namespace: "guest-velvet-rocket"
+spec:
+  parameters:
+    dataRetention: "delete"
