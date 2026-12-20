@@ -8,5 +8,5 @@ metadata:
     argocd.argoproj.io/sync-wave: "-1"
 data:
   SHELLY_ADDR: "192.168.10.188"
-  SHELLY_CALLBACK_BASE: "http://192.168.10.101:30880"
+  SHELLY_CALLBACK_BASE: "http://192.168.10.142:30880"
   WATTS_THRESHOLD: "300"
