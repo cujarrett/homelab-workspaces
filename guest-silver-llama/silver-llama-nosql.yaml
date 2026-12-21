@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "silver-llama-nosql"
-  namespace: "guest-silver-llama"
-spec:
-  parameters:
-    dataRetention: "delete"
