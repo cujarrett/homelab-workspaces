@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "chrome-volcano-store"
+  namespace: "guest-chrome-volcano"
+spec:
+  parameters:
+    dataRetention: "delete"
