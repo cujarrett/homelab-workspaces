@@ -17,29 +17,25 @@ on:
       app_private_key:
         required: true
 
+# The job writes with the App token alone, so the workflow token gets nothing.
+permissions: {}
+
 jobs:
   update-tag:
     runs-on: ubuntu-latest
     steps:
       - name: Derive defaults from repo name
         id: defaults
+        # Inputs reach the shell as env values, so a caller's text is never run as script.
+        env:
+          IN_IMAGE: ${{ inputs.image }}
+          IN_NAMESPACE: ${{ inputs.namespace }}
+          IN_FILE: ${{ inputs.file }}
         run: |
           REPO_NAME="${GITHUB_REPOSITORY#*/}"  # strips "cujarrett/" prefix
-
-          IMAGE="${{ inputs.image }}"
-          if [[ -z "$IMAGE" ]]; then
-            IMAGE="ghcr.io/cujarrett/${REPO_NAME}"
-          fi
-
-          NAMESPACE="${{ inputs.namespace }}"
-          if [[ -z "$NAMESPACE" ]]; then
-            NAMESPACE="${REPO_NAME}"
-          fi
-
-          FILE="${{ inputs.file }}"
-          if [[ -z "$FILE" ]]; then
-            FILE="${NAMESPACE}/${REPO_NAME}.yaml"
-          fi
+          IMAGE="${IN_IMAGE:-ghcr.io/cujarrett/${REPO_NAME}}"
+          NAMESPACE="${IN_NAMESPACE:-${REPO_NAME}}"
+          FILE="${IN_FILE:-${NAMESPACE}/${REPO_NAME}.yaml}"
 
           echo "image=$IMAGE" >> "$GITHUB_OUTPUT"
           echo "file=$FILE"   >> "$GITHUB_OUTPUT"
@@ -48,18 +44,19 @@ jobs:
       # and signed by GitHub.
       - name: Mint app token
         id: app-token
-        uses: actions/create-github-app-token@v3
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: Iv23liC9AQ1xrWzEe4nX
           private-key: ${{ secrets.app_private_key }}
           repositories: homelab-workspaces
+          permission-contents: write
 
       - name: Update image tag
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          FILE: ${{ steps.defaults.outputs.file }}
+          IMAGE: ${{ steps.defaults.outputs.image }}
         run: |
-          FILE="${{ steps.defaults.outputs.file }}"
-          IMAGE="${{ steps.defaults.outputs.image }}"
           REPO=cujarrett/homelab-workspaces
           SHA_TAG=sha-${GITHUB_SHA}
 
