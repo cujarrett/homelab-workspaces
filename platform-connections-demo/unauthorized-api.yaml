@@ -5,7 +5,7 @@ metadata:
   namespace: platform-connections-demo
 spec:
   parameters:
-    image: ghcr.io/cujarrett/platform-connections-demo-downstream:sha-1fa7b807db004867ec8297f6c802a68ce40e1251
+    image: ghcr.io/cujarrett/platform-connections-demo-downstream:sha-e58c0e570df90318a40dc3a4b697b77ad872b00e
     repo: https://github.com/cujarrett/platform-connections-demo
     port: 8080
     replicas: 1
