@@ -11,3 +11,13 @@ spec:
     replicas: 1
     size: md
     dataRetention: retain
+    consumes:
+      # Jetpack
+      - host: public-api.wordpress.com
+      - host: jetpack.wordpress.com
+      # MonsterInsights (google-analytics-for-wordpress)
+      - host: api.monsterinsights.com
+      - host: app.monsterinsights.com
+      # Shareaholic
+      - host: api.shareaholic.com
+      - host: cm-web.shareaholic.com
