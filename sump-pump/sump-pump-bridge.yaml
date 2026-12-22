@@ -5,7 +5,7 @@ metadata:
   namespace: sump-pump
 spec:
   parameters:
-    image: ghcr.io/cujarrett/sump-pump-bridge:sha-f350d8c382f1d9814ce3628e986f1661acdfb42f
+    image: ghcr.io/cujarrett/sump-pump-bridge:sha-d282a5ff212afacc393854e95832fd4deea2bc58
     repo: https://github.com/cujarrett/sump-pump
     port: 8080
     host: sump-pump-bridge.local.lab
