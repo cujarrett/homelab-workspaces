@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "silver-rocket-nosql"
+  namespace: "guest-silver-rocket"
+spec:
+  parameters:
+    dataRetention: "delete"
