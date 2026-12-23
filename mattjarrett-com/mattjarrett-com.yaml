@@ -15,3 +15,7 @@ spec:
       # Jetpack
       - host: public-api.wordpress.com
       - host: jetpack.wordpress.com
+      - host: api.bruteprotect.com
+      - host: dashboard.wordpress.com
+      - host: pixel.wp.com
+      - host: widgets.wp.com
