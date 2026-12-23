@@ -6,5 +6,5 @@ metadata:
 spec:
   parameters:
     graph: storefront
-    # Kargo writes the digest here when someone promotes Freight that passed test.
+    # Kargo writes the digest here after Freight passes test.
     image: ghcr.io/cujarrett/storefront-reviews@sha256:5898155f7363c4877f59356af1901c84582aa5cacb3236e2a04d83f6a017f375
