@@ -15,9 +15,19 @@ spec:
       # Jetpack
       - host: public-api.wordpress.com
       - host: jetpack.wordpress.com
+      - host: api.bruteprotect.com
+      - host: dashboard.wordpress.com
+      - host: pixel.wp.com
+      - host: widgets.wp.com
       # MonsterInsights (google-analytics-for-wordpress)
       - host: api.monsterinsights.com
       - host: app.monsterinsights.com
+      - host: plugin-cdn.monsterinsights.com
+      - host: www.monsterinsights.com
+      - host: cdn.get.mi-translations.com
       # Shareaholic
       - host: api.shareaholic.com
       - host: cm-web.shareaholic.com
+      - host: web.shareaholic.com
+      # NextGEN Gallery
+      - host: plugin.imagely.com
