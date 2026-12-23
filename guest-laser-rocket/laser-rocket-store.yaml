@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "laser-rocket-store"
+  namespace: "guest-laser-rocket"
+spec:
+  parameters:
+    dataRetention: "delete"
