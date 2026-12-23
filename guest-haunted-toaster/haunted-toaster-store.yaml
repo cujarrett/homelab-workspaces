@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "haunted-toaster-store"
-  namespace: "guest-haunted-toaster"
-spec:
-  parameters:
-    dataRetention: "delete"
