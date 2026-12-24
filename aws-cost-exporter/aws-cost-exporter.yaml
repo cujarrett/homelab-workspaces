@@ -10,8 +10,9 @@ spec:
     port: 8080
     # Serves metrics on the traffic port, so the default 9090 would scrape nothing.
     metricsPort: 8080
-    # CloudWatch in us-east-1 is the only call it makes.
+    # CloudWatch holds the account's bill. Cost Explorer splits it by workload.
     consumes:
       - { host: monitoring.us-east-1.amazonaws.com }
+      - { host: ce.us-east-1.amazonaws.com }
     managedSecretRefs:
       - name: aws-cost-exporter-credentials
