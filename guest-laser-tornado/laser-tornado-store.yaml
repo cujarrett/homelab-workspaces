@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "laser-tornado-store"
-  namespace: "guest-laser-tornado"
-spec:
-  parameters:
-    dataRetention: "delete"
