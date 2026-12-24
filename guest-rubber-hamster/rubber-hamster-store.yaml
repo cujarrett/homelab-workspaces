@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "rubber-hamster-store"
-  namespace: "guest-rubber-hamster"
-spec:
-  parameters:
-    dataRetention: "delete"
