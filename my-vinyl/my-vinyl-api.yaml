@@ -8,7 +8,7 @@ spec:
     image: ghcr.io/cujarrett/my-vinyl-api:sha-278ed10dc3aff029d5055a48fc89a33eb04e8ac7
     repo: https://github.com/cujarrett/my-vinyl-api
     port: 8080
-    replicas: 30
+    replicas: 1
     host: my-vinyl-api.local.lab
     managedSecretRefs:
       - name: discogs-credentials
