@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "electric-spatula-store"
-  namespace: "guest-electric-spatula"
-spec:
-  parameters:
-    dataRetention: "delete"
