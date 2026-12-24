@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "blazing-hamster-store"
-  namespace: "guest-blazing-hamster"
-spec:
-  parameters:
-    dataRetention: "delete"
