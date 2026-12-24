@@ -8,7 +8,7 @@ metadata:
   namespace: launchpad
 spec:
   parameters:
-    image: ghcr.io/cujarrett/launchpad-api:sha-707b29505a5a3ae31d297e2bdd075c3f1c016293
+    image: ghcr.io/cujarrett/launchpad-api:sha-21a8292372bd94c80afbd3ce29803c0b7b6a8345
     repo: https://github.com/cujarrett/launchpad-api
     port: 8080
     metricsPort: 8080
