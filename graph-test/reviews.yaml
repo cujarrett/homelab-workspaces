@@ -7,4 +7,4 @@ spec:
   parameters:
     graph: storefront
     # Kargo writes each new build here. See the kargo-storefront project at kargo.local.lab.
-    image: ghcr.io/cujarrett/storefront-reviews@sha256:bb6278127368fc6bc4b34445261b8368d151cd5e8876d9fbc6120fb8f52c5d94
+    image: ghcr.io/cujarrett/storefront-reviews@sha256:abf8bcc9f8bb3f1bce200fcfcb73916290499f390277599aeb60f4513ff44649
