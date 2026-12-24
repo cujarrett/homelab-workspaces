@@ -24,9 +24,11 @@ spec:
     consumes:
       - { host: api.github.com }
       # Loki holds the sandbox launch locations for the home page map.
-      # It runs outside the mesh, so it is declared by its service name like an off-platform host.
+      # Prometheus holds the usual speed of each data store for the app demo.
+      # Both run outside the mesh, so they are declared by service name like off-platform hosts.
       # Plain HTTP, because there is no sidecar to speak mTLS to.
       - { host: loki.monitoring.svc.cluster.local, port: 3100, protocol: HTTP }
+      - { host: monitoring-kube-prometheus-prometheus.monitoring.svc.cluster.local, port: 9090, protocol: HTTP }
     provides:
       - name: launchpad
         auth: mesh
