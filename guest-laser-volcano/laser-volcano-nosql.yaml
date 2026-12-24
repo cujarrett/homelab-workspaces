@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "laser-volcano-nosql"
-  namespace: "guest-laser-volcano"
-spec:
-  parameters:
-    dataRetention: "delete"

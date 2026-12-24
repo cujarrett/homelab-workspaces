@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "laser-volcano-store"
-  namespace: "guest-laser-volcano"
-spec:
-  parameters:
-    dataRetention: "delete"
