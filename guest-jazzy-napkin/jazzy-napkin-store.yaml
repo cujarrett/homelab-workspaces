@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "jazzy-napkin-store"
-  namespace: "guest-jazzy-napkin"
-spec:
-  parameters:
-    dataRetention: "delete"
