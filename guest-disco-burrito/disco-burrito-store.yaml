@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "disco-burrito-store"
-  namespace: "guest-disco-burrito"
-spec:
-  parameters:
-    dataRetention: "delete"
