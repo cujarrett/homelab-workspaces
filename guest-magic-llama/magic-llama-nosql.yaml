@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "magic-llama-nosql"
+  namespace: "guest-magic-llama"
+spec:
+  parameters:
+    dataRetention: "delete"
