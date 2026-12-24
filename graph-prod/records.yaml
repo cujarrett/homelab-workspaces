@@ -7,4 +7,4 @@ spec:
   parameters:
     graph: storefront
     # Kargo writes the digest here after Freight passes test.
-    image: ghcr.io/cujarrett/storefront-records@sha256:47c4795c1d9fa3e7d4fd6b8e6f60b14f45ffcbea09198cf9ba8c45b0e3272404
+    image: ghcr.io/cujarrett/storefront-records@sha256:ccb26dbbd2192ff107c0dd69ea2b6be1f051ef0ba3b121d7cb260b170b20e223
