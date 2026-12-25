@@ -5,7 +5,7 @@ metadata:
   namespace: homelab-stats
 spec:
   parameters:
-    image: ghcr.io/cujarrett/homelab-stats:sha-e076611d84376c8c8da2e4b48967ca9eb3e052cb
+    image: ghcr.io/cujarrett/homelab-stats:sha-edf9e55a79412a128b0b3408f149b2d426bd3e1b
     repo: https://github.com/cujarrett/homelab-stats
     port: 8080
     metricsPort: 8080
