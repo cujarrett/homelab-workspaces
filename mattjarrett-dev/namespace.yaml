@@ -4,6 +4,8 @@ metadata:
   name: mattjarrett-dev
   labels:
     platform.local.lab/workloads: "true"
+    # Serves the 404 page for unused *.mattjarrett.dev names.
+    platform.local.lab/sandbox: "true"
     pod-security.kubernetes.io/enforce: restricted
     pod-security.kubernetes.io/warn: restricted
     pod-security.kubernetes.io/audit: restricted
