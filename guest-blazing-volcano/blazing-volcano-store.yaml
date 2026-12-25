@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "blazing-volcano-store"
-  namespace: "guest-blazing-volcano"
-spec:
-  parameters:
-    dataRetention: "delete"
