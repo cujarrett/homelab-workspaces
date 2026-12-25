@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "cosmic-factory-store"
-  namespace: "guest-cosmic-factory"
-spec:
-  parameters:
-    dataRetention: "delete"
