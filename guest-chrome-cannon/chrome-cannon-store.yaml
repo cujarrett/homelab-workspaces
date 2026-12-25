@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "chrome-cannon-store"
-  namespace: "guest-chrome-cannon"
-spec:
-  parameters:
-    dataRetention: "delete"
