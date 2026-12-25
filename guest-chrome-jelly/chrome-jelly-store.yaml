@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "chrome-jelly-store"
-  namespace: "guest-chrome-jelly"
-spec:
-  parameters:
-    dataRetention: "delete"
