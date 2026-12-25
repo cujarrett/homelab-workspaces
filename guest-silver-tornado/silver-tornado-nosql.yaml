@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "silver-tornado-nosql"
+  namespace: "guest-silver-tornado"
+spec:
+  parameters:
+    dataRetention: "delete"
