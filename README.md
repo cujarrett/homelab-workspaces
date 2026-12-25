@@ -17,7 +17,7 @@ Most files are Crossplane XR instances - the `kind` tells you which XRD. A direc
 
 The `namespace.yaml` is not optional. ArgoCD syncs with `CreateNamespace=true` and would make the namespace on its own, but the one it makes has no labels - so the workload never gets an Istio sidecar.
 
-Directories named `guest-<word>-<word>` - `guest-quantum-pickle`, say - are written and deleted by `launchpad-api` through the GitHub API as guest sandboxes come and go. Never hand-edit them. Each one carries a `guest.yaml` holding its creation time and which of the five fixed DNS slots it was given; the slot is what decides its public hostname, and it has nothing to do with the name. Every other directory is hand-maintained.
+Directories named `guest-<word>-<word>` - `guest-quantum-pickle`, say - are written and deleted by `launchpad-api` through the GitHub API as guest sandboxes come and go. Never hand-edit them. Each one carries a `guest.yaml` holding its creation time. The name decides its public hostnames: `guest-quantum-pickle` serves `quantum-pickle.mattjarrett.dev` and `quantum-pickle-api.mattjarrett.dev`. Every other directory is hand-maintained.
 
 ## How deploys work
 
