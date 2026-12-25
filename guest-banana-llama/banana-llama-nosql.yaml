@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "banana-llama-nosql"
-  namespace: "guest-banana-llama"
-spec:
-  parameters:
-    dataRetention: "delete"

@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "banana-llama-store"
-  namespace: "guest-banana-llama"
-spec:
-  parameters:
-    dataRetention: "delete"
