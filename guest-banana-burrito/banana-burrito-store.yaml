@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "banana-burrito-store"
+  namespace: "guest-banana-burrito"
+spec:
+  parameters:
+    dataRetention: "delete"
