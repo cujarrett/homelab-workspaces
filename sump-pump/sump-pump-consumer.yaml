@@ -5,7 +5,7 @@ metadata:
   namespace: sump-pump
 spec:
   parameters:
-    image: ghcr.io/cujarrett/sump-pump-consumer:sha-61ba947529c272773192993ef618d608252512c6
+    image: ghcr.io/cujarrett/sump-pump-consumer:sha-9090851eb46b09d02f413f6e1758dd5bfd1a4054
     repo: https://github.com/cujarrett/sump-pump
     port: 8080
     scrapeInterval: "10s"
