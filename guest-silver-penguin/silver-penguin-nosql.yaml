@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "silver-penguin-nosql"
-  namespace: "guest-silver-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
