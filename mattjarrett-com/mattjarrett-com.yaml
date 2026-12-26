@@ -8,7 +8,6 @@ spec:
     host: mattjarrett.com
     storageSize: "7Gi"
     dbStorageSize: "1Gi"
-    replicas: 1
     size: md
     dataRetention: retain
     consumes:

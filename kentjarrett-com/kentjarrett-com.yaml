@@ -8,7 +8,6 @@ spec:
     host: kentjarrett.com
     storageSize: "10Gi"
     dbStorageSize: "2Gi"
-    replicas: 1
     size: md
     dataRetention: retain
     consumes:
