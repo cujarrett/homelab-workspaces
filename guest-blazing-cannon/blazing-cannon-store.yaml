@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "blazing-cannon-store"
-  namespace: "guest-blazing-cannon"
-spec:
-  parameters:
-    dataRetention: "delete"
