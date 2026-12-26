@@ -12,7 +12,7 @@ spec:
   parameters:
     image: "ghcr.io/cujarrett/demo-api:latest"
     port: 8080
-    replicas: 5
+    replicas: 1
     host: "blazing-spatula-api.mattjarrett.dev"
     sqlRef:
       name: "blazing-spatula-sql"
