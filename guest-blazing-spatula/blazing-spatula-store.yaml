@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "blazing-spatula-store"
-  namespace: "guest-blazing-spatula"
-spec:
-  parameters:
-    dataRetention: "delete"
