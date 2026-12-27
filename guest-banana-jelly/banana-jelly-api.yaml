@@ -21,6 +21,9 @@ spec:
       name: "banana-jelly-nosql"
     objectStorageRefs:
       - name: "banana-jelly-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
