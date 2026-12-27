@@ -21,9 +21,6 @@ spec:
       name: "frozen-hamster-nosql"
     objectStorageRefs:
       - name: "frozen-hamster-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
