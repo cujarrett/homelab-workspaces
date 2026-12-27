@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "neon-tornado-nosql"
-  namespace: "guest-neon-tornado"
-spec:
-  parameters:
-    dataRetention: "delete"
