@@ -21,6 +21,9 @@ spec:
       name: "atomic-burrito-nosql"
     objectStorageRefs:
       - name: "atomic-burrito-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
