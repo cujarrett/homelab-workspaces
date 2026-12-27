@@ -21,9 +21,6 @@ spec:
       name: "blazing-hamster-nosql"
     objectStorageRefs:
       - name: "blazing-hamster-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
