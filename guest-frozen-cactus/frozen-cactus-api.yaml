@@ -21,6 +21,9 @@ spec:
       name: "frozen-cactus-nosql"
     objectStorageRefs:
       - name: "frozen-cactus-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
