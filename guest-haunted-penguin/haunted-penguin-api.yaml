@@ -21,6 +21,9 @@ spec:
       name: "haunted-penguin-nosql"
     objectStorageRefs:
       - name: "haunted-penguin-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
