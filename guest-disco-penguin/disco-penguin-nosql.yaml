@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "disco-penguin-nosql"
-  namespace: "guest-disco-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"

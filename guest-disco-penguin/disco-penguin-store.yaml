@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "disco-penguin-store"
-  namespace: "guest-disco-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
