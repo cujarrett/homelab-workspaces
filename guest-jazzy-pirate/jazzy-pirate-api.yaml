@@ -21,6 +21,9 @@ spec:
       name: "jazzy-pirate-nosql"
     objectStorageRefs:
       - name: "jazzy-pirate-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
