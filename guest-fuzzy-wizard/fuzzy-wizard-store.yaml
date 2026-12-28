@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "fuzzy-wizard-store"
-  namespace: "guest-fuzzy-wizard"
-spec:
-  parameters:
-    dataRetention: "delete"
