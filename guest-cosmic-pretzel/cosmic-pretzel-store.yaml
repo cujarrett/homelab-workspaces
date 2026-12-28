@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "cosmic-pretzel-store"
-  namespace: "guest-cosmic-pretzel"
-spec:
-  parameters:
-    dataRetention: "delete"
