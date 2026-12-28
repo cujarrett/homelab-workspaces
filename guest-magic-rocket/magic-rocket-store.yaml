@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "magic-rocket-store"
-  namespace: "guest-magic-rocket"
-spec:
-  parameters:
-    dataRetention: "delete"
