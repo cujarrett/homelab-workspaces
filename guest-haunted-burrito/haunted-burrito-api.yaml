@@ -21,9 +21,6 @@ spec:
       name: "haunted-burrito-nosql"
     objectStorageRefs:
       - name: "haunted-burrito-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
