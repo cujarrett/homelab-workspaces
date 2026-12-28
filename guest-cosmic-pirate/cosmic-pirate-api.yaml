@@ -21,9 +21,6 @@ spec:
       name: "cosmic-pirate-nosql"
     objectStorageRefs:
       - name: "cosmic-pirate-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
