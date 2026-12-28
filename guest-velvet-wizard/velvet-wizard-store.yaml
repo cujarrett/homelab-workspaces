@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "velvet-wizard-store"
-  namespace: "guest-velvet-wizard"
-spec:
-  parameters:
-    dataRetention: "delete"
