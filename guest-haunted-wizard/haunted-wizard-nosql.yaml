@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "haunted-wizard-nosql"
+  namespace: "guest-haunted-wizard"
+spec:
+  parameters:
+    dataRetention: "delete"
