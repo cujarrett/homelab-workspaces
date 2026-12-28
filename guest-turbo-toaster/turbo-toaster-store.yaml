@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "turbo-toaster-store"
+  namespace: "guest-turbo-toaster"
+spec:
+  parameters:
+    dataRetention: "delete"
