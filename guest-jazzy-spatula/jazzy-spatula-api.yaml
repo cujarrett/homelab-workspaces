@@ -19,8 +19,6 @@ spec:
       backend: private-cloud
     nosqlRef:
       name: "jazzy-spatula-nosql"
-    objectStorageRefs:
-      - name: "jazzy-spatula-store"
     cache:
       enabled: true
       backend: private-cloud
