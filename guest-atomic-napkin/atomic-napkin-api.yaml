@@ -21,6 +21,9 @@ spec:
       name: "atomic-napkin-nosql"
     objectStorageRefs:
       - name: "atomic-napkin-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
