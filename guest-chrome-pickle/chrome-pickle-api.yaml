@@ -21,9 +21,6 @@ spec:
       name: "chrome-pickle-nosql"
     objectStorageRefs:
       - name: "chrome-pickle-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
