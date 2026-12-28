@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "cosmic-pretzel-nosql"
+  namespace: "guest-cosmic-pretzel"
+spec:
+  parameters:
+    dataRetention: "delete"
