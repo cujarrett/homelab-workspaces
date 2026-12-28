@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "electric-llama-store"
-  namespace: "guest-electric-llama"
-spec:
-  parameters:
-    dataRetention: "delete"
