@@ -21,9 +21,6 @@ spec:
       name: "blazing-pickle-nosql"
     objectStorageRefs:
       - name: "blazing-pickle-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
