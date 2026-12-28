@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "golden-napkin-store"
+  namespace: "guest-golden-napkin"
+spec:
+  parameters:
+    dataRetention: "delete"
