@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "fuzzy-rocket-store"
-  namespace: "guest-fuzzy-rocket"
-spec:
-  parameters:
-    dataRetention: "delete"
