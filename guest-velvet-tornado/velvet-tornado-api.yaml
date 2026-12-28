@@ -14,6 +14,9 @@ spec:
     port: 8080
     replicas: 1
     host: "velvet-tornado-api.mattjarrett.dev"
+    sqlRef:
+      name: "velvet-tornado-sql"
+      backend: private-cloud
     nosqlRef:
       name: "velvet-tornado-nosql"
     objectStorageRefs:
