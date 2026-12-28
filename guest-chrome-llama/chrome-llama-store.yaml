@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "chrome-llama-store"
-  namespace: "guest-chrome-llama"
-spec:
-  parameters:
-    dataRetention: "delete"
