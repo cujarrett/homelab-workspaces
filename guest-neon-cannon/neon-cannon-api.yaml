@@ -14,9 +14,6 @@ spec:
     port: 8080
     replicas: 1
     host: "neon-cannon-api.mattjarrett.dev"
-    sqlRef:
-      name: "neon-cannon-sql"
-      backend: private-cloud
     nosqlRef:
       name: "neon-cannon-nosql"
     objectStorageRefs:
