@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "jazzy-pirate-nosql"
-  namespace: "guest-jazzy-pirate"
-spec:
-  parameters:
-    dataRetention: "delete"
