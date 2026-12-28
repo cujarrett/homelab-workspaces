@@ -21,9 +21,6 @@ spec:
       name: "disco-cactus-nosql"
     objectStorageRefs:
       - name: "disco-cactus-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
