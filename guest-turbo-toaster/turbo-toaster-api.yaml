@@ -12,7 +12,7 @@ spec:
   parameters:
     image: "ghcr.io/cujarrett/demo-api:latest"
     port: 8080
-    replicas: 3
+    replicas: 2
     host: "turbo-toaster-api.mattjarrett.dev"
     sqlRef:
       name: "turbo-toaster-sql"
