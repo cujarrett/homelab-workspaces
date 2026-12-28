@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "frozen-hamster-store"
-  namespace: "guest-frozen-hamster"
-spec:
-  parameters:
-    dataRetention: "delete"
