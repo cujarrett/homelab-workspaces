@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "haunted-penguin-nosql"
-  namespace: "guest-haunted-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
