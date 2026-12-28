@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "banana-penguin-store"
-  namespace: "guest-banana-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
