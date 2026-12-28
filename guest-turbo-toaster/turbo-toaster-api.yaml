@@ -17,8 +17,6 @@ spec:
     sqlRef:
       name: "turbo-toaster-sql"
       backend: private-cloud
-    nosqlRef:
-      name: "turbo-toaster-nosql"
     objectStorageRefs:
       - name: "turbo-toaster-store"
     cache:
