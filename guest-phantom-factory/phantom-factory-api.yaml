@@ -12,7 +12,7 @@ spec:
   parameters:
     image: "ghcr.io/cujarrett/demo-api:latest"
     port: 8080
-    replicas: 3
+    replicas: 1
     host: "phantom-factory-api.mattjarrett.dev"
     sqlRef:
       name: "phantom-factory-sql"
@@ -21,9 +21,6 @@ spec:
       name: "phantom-factory-nosql"
     objectStorageRefs:
       - name: "phantom-factory-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
