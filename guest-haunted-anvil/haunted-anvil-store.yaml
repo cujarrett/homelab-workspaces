@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "haunted-anvil-store"
-  namespace: "guest-haunted-anvil"
-spec:
-  parameters:
-    dataRetention: "delete"
