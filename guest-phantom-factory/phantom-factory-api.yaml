@@ -19,8 +19,6 @@ spec:
       backend: private-cloud
     nosqlRef:
       name: "phantom-factory-nosql"
-    objectStorageRefs:
-      - name: "phantom-factory-store"
     cache:
       enabled: true
       backend: private-cloud
