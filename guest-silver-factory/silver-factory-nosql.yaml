@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "silver-factory-nosql"
-  namespace: "guest-silver-factory"
-spec:
-  parameters:
-    dataRetention: "delete"
