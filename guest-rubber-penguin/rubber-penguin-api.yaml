@@ -17,8 +17,6 @@ spec:
     sqlRef:
       name: "rubber-penguin-sql"
       backend: private-cloud
-    nosqlRef:
-      name: "rubber-penguin-nosql"
     objectStorageRefs:
       - name: "rubber-penguin-store"
     cache:
