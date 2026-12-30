@@ -1,0 +1,33 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: Api
+metadata:
+  name: "shadow-waffle-api"
+  namespace: "guest-shadow-waffle"
+  annotations:
+    # AWS binding secrets need a second render pass to pick up the RolesAnywhere
+    # profile ARN. Crossplane's 1m default poll made most sandboxes wait a full
+    # extra minute for that pass - this bounds the wait to 5s.
+    crossplane.io/poll-interval: "5s"
+spec:
+  parameters:
+    image: "ghcr.io/cujarrett/demo-api:latest"
+    port: 8080
+    replicas: 1
+    host: "shadow-waffle-api.mattjarrett.dev"
+    sqlRef:
+      name: "shadow-waffle-sql"
+      backend: private-cloud
+    nosqlRef:
+      name: "shadow-waffle-nosql"
+    objectStorageRefs:
+      - name: "shadow-waffle-store"
+    cache:
+      enabled: true
+      backend: private-cloud
+    readinessCheckPath: "/readyz"
+    provides:
+      - name: demo
+        auth: mesh
+        allowedCallers:
+          - namespace: "guest-shadow-waffle"
+            app: "shadow-waffle-spa"
