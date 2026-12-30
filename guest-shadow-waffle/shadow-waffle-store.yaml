@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "shadow-waffle-store"
-  namespace: "guest-shadow-waffle"
-spec:
-  parameters:
-    dataRetention: "delete"
