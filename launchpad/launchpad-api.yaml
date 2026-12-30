@@ -18,7 +18,7 @@ spec:
       - name: launchpad-github-token
     # Temporal deletes each guest sandbox when it expires.
     workflowSpaceRef:
-      name: launchpad-cleanup
+      name: launchpad-workflows
     # It watches every platform resource to stream live status to the UI.
     callsClusterApi: true
     consumes:

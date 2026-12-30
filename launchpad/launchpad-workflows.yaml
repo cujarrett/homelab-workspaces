@@ -3,7 +3,7 @@
 apiVersion: platform.local.lab/v1alpha1
 kind: WorkflowSpace
 metadata:
-  name: launchpad-cleanup
+  name: launchpad-workflows
   namespace: launchpad
 spec:
   parameters:
