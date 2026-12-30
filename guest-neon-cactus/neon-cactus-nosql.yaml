@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "neon-cactus-nosql"
-  namespace: "guest-neon-cactus"
-spec:
-  parameters:
-    dataRetention: "delete"
