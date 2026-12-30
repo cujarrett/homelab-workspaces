@@ -17,6 +17,9 @@ spec:
       connect-src 'self' https://mattjarrett.dev https://*.mattjarrett.dev https://login.microsoftonline.com https://*.microsoftonline.com;
       frame-ancestors 'none';
       base-uri 'self';
+    # Most requests are API calls passed to launchpad-api, slower than static files.
+    slo:
+      latencyMs: 500
     apiProxies:
       # nginx strips /api/ before forwarding, so upstreamPath puts it back for
       # the Go API, whose routes are registered under that prefix.
