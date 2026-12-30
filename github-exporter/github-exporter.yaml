@@ -9,6 +9,12 @@ spec:
     port: 8080
     # Serves metrics on the traffic port, so the default 9090 would scrape nothing.
     metricsPort: 8080
+    # No host. Only homelab-stats reads the merge counts.
+    provides:
+      - name: merges
+        auth: mesh
+        allowedCallers:
+          - { namespace: homelab-stats, app: homelab-stats }
     consumes:
       - { host: api.github.com }
       # Reads base image digests for the drift gauge.

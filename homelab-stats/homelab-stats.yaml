@@ -27,7 +27,7 @@ spec:
       - { host: prometheus-cluster-availability.monitoring.svc.cluster.local, port: 9090, protocol: HTTP }
       # Loki holds the Traefik access logs behind the attack map. It runs outside the mesh too.
       - { host: loki.monitoring.svc.cluster.local, port: 3100, protocol: HTTP }
-      # The blog-stats gist, for the automerge chart.
-      - { host: api.github.com }
+      # Merge counts, for the automerge chart.
+      - { namespace: github-exporter, app: github-exporter }
       # Cloudflare's analytics, for the requests it stopped before they reached the cluster.
       - { host: api.cloudflare.com }
