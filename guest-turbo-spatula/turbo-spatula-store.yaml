@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "turbo-spatula-store"
-  namespace: "guest-turbo-spatula"
-spec:
-  parameters:
-    dataRetention: "delete"
