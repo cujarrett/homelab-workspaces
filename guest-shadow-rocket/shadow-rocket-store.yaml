@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "shadow-rocket-store"
-  namespace: "guest-shadow-rocket"
-spec:
-  parameters:
-    dataRetention: "delete"
