@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "rubber-penguin-store"
-  namespace: "guest-rubber-penguin"
-spec:
-  parameters:
-    dataRetention: "delete"
