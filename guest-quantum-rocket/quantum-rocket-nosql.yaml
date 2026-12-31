@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "quantum-rocket-nosql"
-  namespace: "guest-quantum-rocket"
-spec:
-  parameters:
-    dataRetention: "delete"
