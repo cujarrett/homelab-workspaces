@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: "banana-pretzel-nosql"
+  namespace: "guest-banana-pretzel"
+spec:
+  parameters:
+    dataRetention: "delete"
