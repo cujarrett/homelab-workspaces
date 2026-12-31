@@ -5,4 +5,5 @@ metadata:
   name: rides
   namespace: roundtrip
 spec:
-  parameters: {}
+  parameters:
+    dataRetention: delete

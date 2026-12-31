@@ -8,3 +8,4 @@ spec:
   parameters:
     backend: private-cloud
     storageSize: 1Gi
+    dataRetention: delete
