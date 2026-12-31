@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "electric-rocket-store"
-  namespace: "guest-electric-rocket"
-spec:
-  parameters:
-    dataRetention: "delete"
