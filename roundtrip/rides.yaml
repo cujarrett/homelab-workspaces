@@ -1,0 +1,8 @@
+# One row that holds how many rides there have been. The public cloud half of the trip.
+apiVersion: platform.local.lab/v1alpha1
+kind: NoSql
+metadata:
+  name: rides
+  namespace: roundtrip
+spec:
+  parameters: {}
