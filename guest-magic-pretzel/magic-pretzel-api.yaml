@@ -21,6 +21,9 @@ spec:
       name: "magic-pretzel-nosql"
     objectStorageRefs:
       - name: "magic-pretzel-store"
+    cache:
+      enabled: true
+      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
