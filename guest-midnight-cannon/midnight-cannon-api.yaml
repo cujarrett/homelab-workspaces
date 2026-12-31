@@ -21,9 +21,6 @@ spec:
       name: "midnight-cannon-nosql"
     objectStorageRefs:
       - name: "midnight-cannon-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
