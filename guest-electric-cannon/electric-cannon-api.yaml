@@ -21,9 +21,6 @@ spec:
       name: "electric-cannon-nosql"
     objectStorageRefs:
       - name: "electric-cannon-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
