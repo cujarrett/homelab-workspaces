@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "silver-waffle-nosql"
-  namespace: "guest-silver-waffle"
-spec:
-  parameters:
-    dataRetention: "delete"
