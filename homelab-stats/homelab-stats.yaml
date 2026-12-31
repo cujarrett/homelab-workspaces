@@ -13,13 +13,14 @@ spec:
     size: xs
     managedSecretRefs:
       - name: cloudflare-token
-    # No host. Only the two sites' nginx pods reach this, through apiProxies.
+    # No host. Only these sites' nginx pods reach this, through apiProxies.
     provides:
       - name: stats
         auth: mesh
         allowedCallers:
           - { namespace: mattjarrett-dev, app: mattjarrett-dev }
           - { namespace: jerks, app: jerks }
+          - { namespace: roundtrip, app: roundtrip }
     consumes:
       # Prometheus runs outside the mesh, so it is declared by its service name like
       # an off-platform host. Plain HTTP, because there is no sidecar to speak mTLS to.

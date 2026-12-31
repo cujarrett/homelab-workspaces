@@ -1,0 +1,19 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: Spa
+metadata:
+  name: roundtrip
+  namespace: roundtrip
+spec:
+  parameters:
+    image: ghcr.io/cujarrett/roundtrip:latest
+    repo: https://github.com/cujarrett/roundtrip
+    host: roundtrip.mattjarrett.dev
+    contentSecurityPolicy: "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none';"
+    replicas: 1
+    size: xs
+    apiProxies:
+      # Only /stats is forwarded, so anything else homelab-stats serves stays private.
+      - path: /api/stats/
+        app: homelab-stats
+        namespace: homelab-stats
+        upstreamPath: /stats
