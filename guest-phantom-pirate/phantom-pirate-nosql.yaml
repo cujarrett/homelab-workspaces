@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: NoSql
-metadata:
-  name: "phantom-pirate-nosql"
-  namespace: "guest-phantom-pirate"
-spec:
-  parameters:
-    dataRetention: "delete"
