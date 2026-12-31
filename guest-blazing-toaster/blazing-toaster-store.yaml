@@ -1,8 +1,0 @@
-apiVersion: platform.local.lab/v1alpha1
-kind: ObjectStorage
-metadata:
-  name: "blazing-toaster-store"
-  namespace: "guest-blazing-toaster"
-spec:
-  parameters:
-    dataRetention: "delete"
