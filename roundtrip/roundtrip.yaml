@@ -5,7 +5,7 @@ metadata:
   namespace: roundtrip
 spec:
   parameters:
-    image: ghcr.io/cujarrett/roundtrip:sha-672da9810a01373fdd0126371df51ea0731eda14
+    image: ghcr.io/cujarrett/roundtrip:sha-1e2f73829a0c866a9658762471d401aef427279c
     repo: https://github.com/cujarrett/roundtrip
     host: roundtrip.mattjarrett.dev
     contentSecurityPolicy: "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none';"
