@@ -65,6 +65,12 @@ jobs:
           for attempt in 1 2 3 4 5; do
             FILE_SHA=$(gh api /repos/$REPO/contents/$FILE --jq '.sha')
             CONTENT=$(gh api /repos/$REPO/contents/$FILE --jq '.content' | tr -d '\n' | base64 -d)
+            # Builds can finish out of order. A newer commit that is already live stays.
+            LIVE=$(echo "$CONTENT" | sed -n "s|.*image: ${IMAGE}:sha-||p")
+            if [ "$(gh api "/repos/$GITHUB_REPOSITORY/compare/$GITHUB_SHA...$LIVE" --jq .status)" = ahead ]; then
+              echo "$IMAGE already runs a newer commit, $LIVE"
+              exit 0
+            fi
             UPDATED=$(echo "$CONTENT" | sed "s|image: ${IMAGE}:.*|image: ${IMAGE}:${SHA_TAG}|")
 
             if gh api --method PUT /repos/$REPO/contents/$FILE \
