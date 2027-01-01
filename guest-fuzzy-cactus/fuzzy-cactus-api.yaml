@@ -14,16 +14,8 @@ spec:
     port: 8080
     replicas: 3
     host: "fuzzy-cactus-api.mattjarrett.dev"
-    sqlRef:
-      name: "fuzzy-cactus-sql"
-      backend: private-cloud
-    nosqlRef:
-      name: "fuzzy-cactus-nosql"
     objectStorageRefs:
       - name: "fuzzy-cactus-store"
-    cache:
-      enabled: true
-      backend: private-cloud
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
