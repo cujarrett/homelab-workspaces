@@ -14,8 +14,6 @@ spec:
     port: 8080
     replicas: 3
     host: "fuzzy-cactus-api.mattjarrett.dev"
-    objectStorageRefs:
-      - name: "fuzzy-cactus-store"
     readinessCheckPath: "/readyz"
     provides:
       - name: demo
