@@ -27,7 +27,7 @@ See [homelab](https://github.com/cujarrett/homelab) for cluster infra, platform 
 
 ## Adding a new app
 
-First allow the new namespace in the homelab repo: add it to both namespace lists of the `workloads` project in [projects.yaml](https://github.com/cujarrett/homelab/blob/main/cluster/argocd/projects.yaml) and to every namespace list in [workspace-rbac.yaml](https://github.com/cujarrett/homelab/blob/main/cluster/kyverno/workspace-rbac.yaml). Until then the new Application will not sync.
+First allow the new namespace in the homelab repo: add it to both namespace lists of the `workloads` project in [projects.yaml](https://github.com/cujarrett/homelab/blob/main/cluster/argocd/projects.yaml) and to the namespace list in [workspace-rbac.yaml](https://github.com/cujarrett/homelab/blob/main/cluster/kyverno/workspace-rbac.yaml). Until then the new Application will not sync.
 
 Create `<namespace>/namespace.yaml` and `<namespace>/<xr-instance-name>.yaml`, then add a `deploy` job to the source repo's CI in one of the three shapes below.
 
