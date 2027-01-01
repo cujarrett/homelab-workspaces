@@ -1,0 +1,8 @@
+apiVersion: platform.local.lab/v1alpha1
+kind: ObjectStorage
+metadata:
+  name: "haunted-rocket-store"
+  namespace: "guest-haunted-rocket"
+spec:
+  parameters:
+    dataRetention: "delete"
